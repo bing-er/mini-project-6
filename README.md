@@ -80,7 +80,7 @@ tf.config.list_physical_devices("GPU")
 | **Feature Extraction** | 79.46%        | 1.8028     | 78.92%     |
 | **Fine-Tuning** | **82.15%**    | **1.5789** | **81.66%** |
 
-Fine-tuning improved test accuracy by approximately 11%, demonstrating the advantage of adapting deeper convolutional layers to the target dataset.
+Fine-tuning increased the reported test accuracy from 79.46% to 82.15%: an improvement of 2.69 percentage points (approximately 3.39% relative). These figures describe this project's dataset split and training configuration.
 
 ## 📁 Project Structure
 
